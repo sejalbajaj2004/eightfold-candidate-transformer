@@ -1,0 +1,22 @@
+[
+  {
+    "full_name": "Sejal Bajaj",
+    "primary_email": "sejal16bajaj@gmail.com",
+    "skill_names": [
+      "node.js"
+    ],
+    "years_experience": 2,
+    "overall_confidence": 0.82
+  },
+  {
+    "full_name": "Rohan Mehta",
+    "primary_email": "rohan.mehta@gmail.com",
+    "skill_names": [
+      "python",
+      "django",
+      "sql"
+    ],
+    "years_experience": 2,
+    "overall_confidence": 0.77
+  }
+]

@@ -1,0 +1,94 @@
+[
+  {
+    "candidate_id": "cand_1",
+    "full_name": "Sejal Bajaj",
+    "emails": [
+      "sejal16bajaj@gmail.com"
+    ],
+    "phones": [
+      "+919876543210"
+    ],
+    "headline": "Full Stack Developer",
+    "years_experience": 2,
+    "skills": [
+      {
+        "name": "node.js",
+        "confidence": 0.6,
+        "sources": [
+          "notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Chitkara University",
+        "title": "Full Stack Developer",
+        "start": null,
+        "end": null
+      },
+      {
+        "company": "Chitkara University",
+        "title": "Node.js Developer",
+        "start": null,
+        "end": null
+      }
+    ],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/sejalbajaj2004"
+      }
+    ],
+    "overall_confidence": 0.82
+  },
+  {
+    "candidate_id": "cand_2",
+    "full_name": "Rohan Mehta",
+    "emails": [
+      "rohan.mehta@gmail.com"
+    ],
+    "phones": [
+      "+919123456780"
+    ],
+    "headline": "Backend Developer",
+    "years_experience": 2,
+    "skills": [
+      {
+        "name": "python",
+        "confidence": 0.6,
+        "sources": [
+          "notes"
+        ]
+      },
+      {
+        "name": "django",
+        "confidence": 0.6,
+        "sources": [
+          "notes"
+        ]
+      },
+      {
+        "name": "sql",
+        "confidence": 0.6,
+        "sources": [
+          "notes"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "DataWorks",
+        "title": "Backend Developer",
+        "start": null,
+        "end": null
+      }
+    ],
+    "links": [
+      {
+        "type": "github",
+        "url": "https://github.com/rohanmehta"
+      }
+    ],
+    "overall_confidence": 0.77
+  }
+]

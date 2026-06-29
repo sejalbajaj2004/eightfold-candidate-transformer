@@ -1,0 +1,10 @@
+{
+  "fields": [
+    { "path": "full_name" },
+    { "path": "primary_email", "from": "emails[0]" },
+    { "path": "skill_names", "from": "skills[].name" },
+    { "path": "years_experience" }
+  ],
+  "include_confidence": true,
+  "on_missing": "omit"
+}

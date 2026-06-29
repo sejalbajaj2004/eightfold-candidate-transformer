@@ -1,0 +1,5 @@
+Sejal Bajaj - sejal16bajaj@gmail.com
+Full stack developer with 2 years of project experience. Skills: Node.js, Express, MongoDB, JavaScript, EJS. Built Campus2Career, an internship portal with JWT auth and Groq AI resume analysis.
+---
+Rohan Mehta - rohan.mehta@gmail.com
+Backend focused engineer, 2 years experience. Skills: Python, Django, SQL.
