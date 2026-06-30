@@ -1,3 +1,4 @@
+// Checks one profile for basic problems before it goes into the final output
 function validateProfile(profile) {
   const errors = [];
   if (!profile.full_name && !profile.candidate_id) {
@@ -9,6 +10,7 @@ function validateProfile(profile) {
   return errors;
 }
 
+// Runs validation on every profile and logs any warnings found
 function validateAll(profiles) {
   let allErrors = [];
   profiles.forEach((p, i) => {
@@ -18,7 +20,7 @@ function validateAll(profiles) {
   if (allErrors.length) {
     console.warn("[validation warnings]", JSON.stringify(allErrors, null, 2));
   }
-  return allErrors;
+  return allErrors; // pipeline continues regardless, this is just a warning step
 }
 
 module.exports = { validateAll };
